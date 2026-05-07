@@ -1,0 +1,3 @@
+Natural language processing is a field of artificial intelligence.
+It helps computers understand human language.
+Text analytics is widely used in many applications.

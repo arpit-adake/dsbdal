@@ -1,0 +1,3 @@
+Machine learning and natural language processing are closely related.
+Text data can be analyzed using various techniques.
+Artificial intelligence is transforming industries.
